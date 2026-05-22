@@ -19,9 +19,9 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-# AIzaSyAUP1a2HvvpDHRWZEfFSCEMeiPM9RxrjpQ
+
 # Configure Gemini API
-genai.configure(api_key="AIzaSyAUP1a2HvvpDHRWZEfFSCEMeiPM9RxrjpQ")  # Get from https://makersuite.google.com/app/apikey
+genai.configure(api_key="")  # Get from https://makersuite.google.com/app/apikey
 gemini_model = genai.GenerativeModel('gemini-pro')
 
 # Simple ML Model (Random Forest)
@@ -185,7 +185,7 @@ def check_garage_validity(extracted_data: Dict) -> bool:
 @app.get("/health")
 async def health_check():
     return {"status": "healthy"}
-
+# AIzaSyAUP1a2HvvpDHRWZEfFSCEMeiPM9RxrjpQ
 if __name__ == "__main__":
     import uvicorn
     uvicorn.run(app, host="0.0.0.0", port=8000)
