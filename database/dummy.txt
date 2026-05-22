@@ -1,0 +1,13 @@
+curl -X POST http://localhost:8080/api/claims/submit \
+  -H "Content-Type: application/json" \
+  -d '{
+    "user_id": 1,
+    "vehicle_number": "MH01AB1234",
+    "claim_amount": 75000,
+    "accident_description": "Major accident on highway",
+    "documents": {
+      "accident_image": "Vehicle severely damaged",
+      "fir_document": "FIR filed on 2024-01-20",
+      "garage_bill": "Repair cost: ₹75,000"
+    }
+  }'
